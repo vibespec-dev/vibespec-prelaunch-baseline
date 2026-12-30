@@ -42,6 +42,6 @@ The agent should return file paths and line numbers for the four checks. Read th
 
 The free tool at [spec.kalvark.com](https://spec.kalvark.com/?lang=en&utm_source=github&utm_medium=readme) generates a `SPEC.md`, a `schema + RLS.sql` starter, and a 10-item pre-launch checklist, and the `SPEC.md` always includes these four baseline lines.
 
-If you want the longer self-review, the optional US$9 Fix Kit includes a 47-check list, RLS SQL you can run on staging, and TypeScript guards for rate limits and webhooks.
+If you want the longer self-review, the optional US$9 Fix Kit has 55 checks, one prompt: paste one master prompt into your AI coding tool and get a read-only audit report that marks every check PASS, FAIL, N/A or NEEDS REVIEW, with evidence and fixes. It also includes RLS SQL you can run on staging and TypeScript guards for rate limits and webhooks.
 
 Questions: spec@kalvark.com
